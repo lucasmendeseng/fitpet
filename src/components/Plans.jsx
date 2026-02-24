@@ -171,7 +171,6 @@ const Plans = () => {
     title: "Sessão Avulsa",
     price: "R$ 180",
     suffix: "/sessão",
-    duration: "Duração: 60 minutos",
     description: "Atendimento individualizado para casos que não se enquadram nos planos de assinatura ou que demandam abordagem clínica pontual.",
     audience: "Indicada para: Animais paralisados, casos neurológicos complexos, fase inicial de reabilitação e atendimentos pontuais, intercorrências ou reavaliações.",
     features: ["Avaliação física e funcional completa", "Fisioterapia, acupuntura e/ou ozonioterapia, conforme indicação clínica", "Agendamento avulso, sem fidelidade", "Relatório detalhado da sessão no portal do tutor", "Validade: 30 dias após a compra"],
